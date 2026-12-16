@@ -1,0 +1,97 @@
+/* 整個視窗背景與字體 */
+.root {
+    -fx-font-family: "Microsoft JhengHei", "Arial", sans-serif;
+    -fx-font-size: 14px;
+    -fx-background-color: #faf1eb;
+}
+
+/* 主卡片容器（放在 GridPane 上） */
+#mainCard {
+    -fx-background-color: #fffdfb;
+    -fx-background-radius: 12px;
+    -fx-border-color: #edd8c9;
+    -fx-border-radius: 12px;
+    -fx-border-width: 1px;
+    -fx-padding: 22px;
+    -fx-effect: dropshadow(gaussian, rgba(154, 52, 18, 0.12), 14, 0, 0, 4);
+}
+
+/* 標題與副標 */
+#titleLabel {
+    -fx-font-size: 21px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #9a3412;
+}
+
+#subtitleLabel {
+    -fx-font-size: 12px;
+    -fx-text-fill: #7c665a;
+}
+
+/* 標籤與輸入框 */
+.input-label {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2e1e17;
+}
+
+.temp-field {
+    -fx-background-color: #fdf8f5;
+    -fx-text-fill: #23150f;
+    -fx-prompt-text-fill: #a89286;
+    -fx-border-color: #dec4b4;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-border-width: 1.5px;
+    -fx-padding: 7px 10px;
+}
+
+.temp-field:focused {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #ea580c;
+}
+
+/* 換算按鈕 */
+#convertButton {
+    -fx-background-color: linear-gradient(to right, #c2410c, #ea580c);
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 8px 18px;
+    -fx-background-radius: 6px;
+    -fx-cursor: hand;
+}
+
+#convertButton:hover {
+    -fx-background-color: linear-gradient(to right, #d9480f, #f97316);
+}
+
+/* 結果徽章（依狀態切換樣式類別） */
+#resultBadge {
+    -fx-background-color: #f7ece4;
+    -fx-text-fill: #452e23;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-padding: 10px 14px;
+    -fx-background-radius: 8px;
+}
+
+#resultBadge.temp-cold {
+    -fx-background-color: #e0f2fe;
+    -fx-text-fill: #0369a1;
+}
+
+#resultBadge.temp-comfort {
+    -fx-background-color: #dcfce7;
+    -fx-text-fill: #15803d;
+}
+
+#resultBadge.temp-hot {
+    -fx-background-color: #ffedd5;
+    -fx-text-fill: #c2410c;
+}
+
+#resultBadge.temp-error {
+    -fx-background-color: #fee2e2;
+    -fx-text-fill: #b91c1c;
+}
